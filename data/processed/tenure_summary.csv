@@ -1,0 +1,5 @@
+tenure_bucket,customers,churn_rate_pct
+0-6 months,553,56.24
+7-12 months,523,47.23
+13-24 months,912,32.35
+25+ months,1512,15.94

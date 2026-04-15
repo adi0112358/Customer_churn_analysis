@@ -1,0 +1,5 @@
+payment_method,customers,churn_rate_pct
+Electronic check,1201,37.22
+Credit card,833,28.93
+Bank transfer,866,27.94
+Mailed check,600,27.33

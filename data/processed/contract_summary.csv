@@ -1,0 +1,4 @@
+contract_type,customers,churned_customers,churn_rate_pct
+Month-to-month,1971,915,46.42
+One year,812,114,14.04
+Two year,717,65,9.07
